@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "math",
+    "name": "Math",
+    "tagId": "8"
+  },
+  "updatedAt": "2027-01-01T08:49:40.250Z",
+  "problems": [
+    {
+      "frontendId": "2348",
+      "title": "Number of Zero-Filled Subarrays",
+      "slug": "number-of-zero-filled-subarrays",
+      "problemName": "2348-number-of-zero-filled-subarrays",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-zero-filled-subarrays/",
+      "folderPath": "2348-number-of-zero-filled-subarrays/",
+      "readmePath": "2348-number-of-zero-filled-subarrays/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2348-number-of-zero-filled-subarrays.java",
+          "path": "2348-number-of-zero-filled-subarrays/2348-number-of-zero-filled-subarrays.java",
+          "sha": "46fc0dce3a69de0a1519672206ec545311946de3",
+          "lastSyncedAt": "2027-01-01T08:49:40.250Z"
+        }
+      ]
+    }
+  ]
+}
