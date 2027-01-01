@@ -1,0 +1,22 @@
+class Solution {
+    public long zeroFilledSubarray(int[] nums) {
+       long count=0;
+    long res=0;
+        for(long num:nums){
+            if (num == 0){
+                count++;
+                
+            }
+            else{
+                res+=(count)*(count + 1)/2;
+                count=0;
+                
+            }
+           
+            
+        }
+        res+=(count)*(count + 1)/2;
+        
+        return res;
+    }
+}
